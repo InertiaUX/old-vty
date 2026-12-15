@@ -1,6 +1,6 @@
 # Plugins (short reference)
 
-Full guide: **[DEVELOPERS.md](../DEVELOPERS.md)** · Site: [vty.dev/developers](https://vty.dev/developers.html)
+Full guide: **[DEVELOPERS.md](../DEVELOPERS.md)**
 
 Velocity is a lightweight phone host. Plugins are plain HTML folders that depend on a thin host API.
 
@@ -34,7 +34,7 @@ Stable methods: `host:getTheme`, `host:toast`, `shell:openUrl`, `oauth:start`, `
 
 ## Install for users
 
-1. **Plugins → Browse library** — install from the official repo ([vty.dev/library](https://vty.dev/library), feed [vty.dev/repo](https://vty.dev/repo))
+1. **Plugins → Browse library** — install from the official repo ([feed](../apps/web/public/repo.json))
 2. Or **Install from disk** (folder or `.zip` with `velocity.plugin.json`)
 3. Confirm permissions
 4. Open or **Add to Home**

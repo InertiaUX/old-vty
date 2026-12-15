@@ -33,7 +33,14 @@ export type PluginRepoFeed = {
   plugins: PluginRepoEntry[];
 };
 
-export const DEFAULT_PLUGIN_REPO_URL = "https://vty.dev/repo";
+export const DEFAULT_PLUGIN_REPO_URL =
+  "https://raw.githubusercontent.com/InertiaUX/old-vty/main/apps/web/public/repo.json";
+export const DEFAULT_UPDATE_FEED_URL =
+  "https://raw.githubusercontent.com/InertiaUX/old-vty/main/docs/update-feed.json";
+export const PLUGIN_FEED_PAGE_URL =
+  "https://github.com/InertiaUX/old-vty/blob/main/apps/web/public/repo.json";
+export const DEVELOPERS_GUIDE_URL =
+  "https://github.com/InertiaUX/old-vty/blob/main/DEVELOPERS.md";
 
 export const PERMISSION_LABELS: Record<string, string> = {
   network: "Open links and sign-in flows",

@@ -5,6 +5,7 @@ import { useDeviceStore } from "../../store/deviceStore";
 import { usePluginStore } from "../../store/pluginStore";
 import {
   DEFAULT_PLUGIN_REPO_URL,
+  DEVELOPERS_GUIDE_URL,
   fetchPluginRepo,
   inspectPluginPackage,
   installPluginPackage,
@@ -362,15 +363,11 @@ export function PluginsApp() {
               Building one? See{" "}
               <a
                 className="linkish"
-                href="https://vty.dev/developers.html"
+                href={DEVELOPERS_GUIDE_URL}
                 target="_blank"
                 rel="noreferrer"
               >
-                vty.dev/developers
-              </a>{" "}
-              · Web catalog:{" "}
-              <a className="linkish" href="https://vty.dev/library" target="_blank" rel="noreferrer">
-                vty.dev/library
+                the developer guide
               </a>
               .
             </p>

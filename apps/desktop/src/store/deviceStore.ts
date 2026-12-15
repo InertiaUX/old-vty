@@ -12,7 +12,19 @@ import { durableDeviceStorage } from "../lib/deviceStorage";
 import { clampScale } from "../lib/phoneGeometry";
 import { isClockFontId, type ClockFontId } from "../lib/clockStyles";
 import { DEFAULT_WALLPAPER, type WallpaperState } from "../lib/wallpapers";
+import { DEFAULT_PLUGIN_REPO_URL, DEFAULT_UPDATE_FEED_URL } from "../lib/pluginInstall";
 import type { FinishSheen } from "../components/ColorWheel";
+
+/** Saved feeds on this host belong to a different project now. */
+function withoutRetiredHost(url: string, fallback: string): string {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    if (host === "vty.dev" || host.endsWith(".vty.dev")) return fallback;
+  } catch {
+    return url;
+  }
+  return url;
+}
 
 export type PhoneColor =
   | "graphite"
@@ -560,8 +572,8 @@ export const useDeviceStore = create<DeviceState>()(
       alwaysOnTop: false,
       showNotch: true,
       checkForUpdates: true,
-      updateFeedUrl: "https://vty.dev/updates",
-      pluginRepoUrl: "https://vty.dev/repo",
+      updateFeedUrl: DEFAULT_UPDATE_FEED_URL,
+      pluginRepoUrl: DEFAULT_PLUGIN_REPO_URL,
       developerMode: false,
       autohideDock: false,
       showInDock: true,
@@ -1010,10 +1022,18 @@ export const useDeviceStore = create<DeviceState>()(
               : current.deviceLoadingScreens,
           showNotch:
             typeof p.showNotch === "boolean" ? p.showNotch : current.showNotch,
-          pluginRepoUrl:
+          pluginRepoUrl: withoutRetiredHost(
             typeof p.pluginRepoUrl === "string" && p.pluginRepoUrl.trim()
               ? p.pluginRepoUrl.trim()
               : current.pluginRepoUrl,
+            current.pluginRepoUrl,
+          ),
+          updateFeedUrl: withoutRetiredHost(
+            typeof p.updateFeedUrl === "string" && p.updateFeedUrl.trim()
+              ? p.updateFeedUrl.trim()
+              : current.updateFeedUrl,
+            current.updateFeedUrl,
+          ),
         };
         try {
           if (!Array.isArray(p.homeTiles)) {
@@ -1127,6 +1147,8 @@ export const useDeviceStore = create<DeviceState>()(
             : DEFAULT_SEARCH_ENGINE;
         return {
           ...base,
+          pluginRepoUrl: withoutRetiredHost(base.pluginRepoUrl, current.pluginRepoUrl),
+          updateFeedUrl: withoutRetiredHost(base.updateFeedUrl, current.updateFeedUrl),
           homeTiles: finalTiles,
           homePages: pages,
           dockTileIds: dockIds,

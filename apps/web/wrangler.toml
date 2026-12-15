@@ -1,9 +1,9 @@
-# Cloudflare Pages - static site for https://vty.dev
+# Cloudflare Pages static site for the old desktop companion.
 # Deploy: npm run deploy:web  (from repo root)
 # Or:     cd apps/web && npm run deploy
 #
-# First-time: create the Pages project, then attach the custom domain vty.dev
-# in the Cloudflare dashboard (Workers & Pages → velocity → Custom domains).
+# First-time: create the Pages project in the Cloudflare dashboard.
+# Do not attach a domain that belongs to another project.
 
 name = "velocity"
 compatibility_date = "2026-08-01"

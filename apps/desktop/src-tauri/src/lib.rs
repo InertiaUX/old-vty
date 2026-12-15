@@ -372,7 +372,8 @@ fn copy_dir(src: &PathBuf, dst: &PathBuf) -> Result<(), String> {
     Ok(())
 }
 
-const DEFAULT_UPDATE_FEED: &str = "https://vty.dev/updates";
+const DEFAULT_UPDATE_FEED: &str =
+    "https://raw.githubusercontent.com/InertiaUX/old-vty/main/docs/update-feed.json";
 
 /// Fallback if the primary feed host is unreachable (e.g. before Pages deploy).
 const FALLBACK_UPDATE_FEEDS: &[&str] = &[
@@ -380,7 +381,8 @@ const FALLBACK_UPDATE_FEEDS: &[&str] = &[
     "https://api.github.com/repos/InertiaUX/Velocity/releases/latest",
 ];
 
-const DEFAULT_PLUGIN_REPO: &str = "https://vty.dev/repo";
+const DEFAULT_PLUGIN_REPO: &str =
+    "https://raw.githubusercontent.com/InertiaUX/old-vty/main/apps/web/public/repo.json";
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 struct GitHubTarget {

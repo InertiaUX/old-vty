@@ -2,7 +2,7 @@
   "name": "velocity",
   "private": true,
   "version": "0.1.0",
-  "description": "Velocity - desktop phone companion for shortcuts and plugins (https://vty.dev)",
+  "description": "Desktop phone companion for shortcuts and plugins",
   "workspaces": [
     "apps/desktop",
     "apps/web",

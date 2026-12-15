@@ -7,7 +7,7 @@ Keep the phone-as-window UX, stay MIT-clean, and don't claim Rockstar/Take-Two a
 
 1. [README.md](README.md) and [NOTICE](NOTICE)
 2. [docs/architecture.md](docs/architecture.md), [docs/plugins.md](docs/plugins.md)
-3. Site: [vty.dev](https://vty.dev) (`apps/web`) · Plugin authoring: [DEVELOPERS.md](DEVELOPERS.md)
+3. Static site: `apps/web` · Plugin authoring: [DEVELOPERS.md](DEVELOPERS.md)
 
 ## Useful work
 

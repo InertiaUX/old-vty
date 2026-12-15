@@ -6,9 +6,8 @@ Velocity can load a remote **plugin repository** — a JSON catalog of installab
 
 | URL | Purpose |
 |-----|---------|
-| [https://vty.dev/repo](https://vty.dev/repo) | Official repo JSON (default in the app) |
-| [https://vty.dev/library](https://vty.dev/library) | Browse the catalog in a browser |
-| [https://vty.dev/repo.json](https://vty.dev/repo.json) | Same feed (explicit `.json`) |
+| [apps/web/public/repo.json](../apps/web/public/repo.json) | Official repo JSON (default in the app) |
+| [apps/web/library.html](../apps/web/library.html) | Catalog page in this repo |
 
 In Velocity: **Plugins → Browse library**, or set a custom repo URL in Settings (Developer mode).
 
@@ -17,7 +16,7 @@ In Velocity: **Plugins → Browse library**, or set a custom repo URL in Setting
 ```json
 {
   "name": "Velocity Official",
-  "url": "https://vty.dev/repo",
+  "url": "https://raw.githubusercontent.com/InertiaUX/old-vty/main/apps/web/public/repo.json",
   "updated": "2026-08-10",
   "description": "Optional blurb",
   "plugins": [
@@ -94,7 +93,7 @@ Rebuild official packages:
 3. In Velocity → Settings → Developer mode → set **Plugin repo URL** to your feed or GitHub link.
 4. Open **Plugins → Browse library**.
 
-CORS: the desktop app fetches via `curl` (no browser CORS). The web library at `vty.dev/library` fetches same-origin `/repo` by default; third-party sites that embed the feed need CORS headers if they call it from the browser.
+CORS: the desktop app fetches via `curl` (no browser CORS). The library page fetches same-origin `/repo` by default; third-party sites that embed the feed need CORS headers if they call it from the browser.
 
 ## Security
 

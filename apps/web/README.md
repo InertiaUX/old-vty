@@ -1,4 +1,4 @@
-# Velocity web (`vty.dev`)
+# Velocity web
 
 Static site. Vite → Cloudflare Pages.
 
@@ -43,7 +43,7 @@ npx wrangler login   # once
 npm run deploy:web
 ```
 
-Then in Cloudflare → Workers & Pages → **velocity** → Custom domains → `vty.dev`.
+Create the Pages project in the Cloudflare dashboard. Do not attach a domain that belongs to another project.
 
 | Git-connected Pages | Value |
 |---------------------|--------|

@@ -11,4 +11,4 @@
 | [update-feed.json](update-feed.json) | App update feed |
 | [../DEVELOPERS.md](../DEVELOPERS.md) | Full plugin authoring guide |
 
-Official web catalog: [vty.dev/library](https://vty.dev/library) · Feed: [vty.dev/repo](https://vty.dev/repo)
+Official catalog feed: [apps/web/public/repo.json](../apps/web/public/repo.json)

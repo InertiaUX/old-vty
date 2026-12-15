@@ -2,7 +2,7 @@
 
 ## Prebuilt releases
 
-Download from [Releases](https://github.com/InertiaUX/Velocity/releases) or [vty.dev](https://vty.dev).
+Download from [Releases](https://github.com/InertiaUX/Velocity/releases).
 
 | Artifact | Notes |
 |----------|--------|
@@ -56,6 +56,6 @@ Tagging `v*` runs GitHub Actions (`.github/workflows/release.yml`) and publishes
 
 ## Updates
 
-Settings → **Updates → Check now**. Default feed: [https://vty.dev/updates](https://vty.dev/updates) (falls back to GitHub raw + Releases API).
+Settings → **Updates → Check now**. Default feed: [update-feed.json](update-feed.json) (falls back to GitHub raw + Releases API).
 
 Feed shape: [update-feed.example.json](update-feed.example.json). Local smoke test: `./scripts/test-updater.sh`.

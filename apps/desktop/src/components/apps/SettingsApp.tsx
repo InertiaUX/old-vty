@@ -27,7 +27,11 @@ import {
 import { CLOCK_FONTS, type ClockFontId } from "../../lib/clockStyles";
 import { WALLPAPER_PRESETS } from "../../lib/wallpapers";
 import { SEARCH_ENGINES, type SearchEngineId } from "../../lib/browser";
-import { DEFAULT_PLUGIN_REPO_URL } from "../../lib/pluginInstall";
+import {
+  DEFAULT_PLUGIN_REPO_URL,
+  DEVELOPERS_GUIDE_URL,
+  PLUGIN_FEED_PAGE_URL,
+} from "../../lib/pluginInstall";
 import { FinishEditor } from "../ColorWheel";
 import { AccentPicker } from "../AccentPicker";
 import { checkUpdates, getAppVersion, type UpdateInfo } from "../../lib/updates";
@@ -511,13 +515,6 @@ export function SettingsApp() {
                   Open Plugins
                 </button>
               </div>
-              <button
-                className="linkish pad"
-                type="button"
-                onClick={() => void openUrl("https://vty.dev/library")}
-              >
-                Open vty.dev/library
-              </button>
             </Section>
 
             <Section title="Repository">
@@ -530,7 +527,7 @@ export function SettingsApp() {
               <Row label="Repo URL">
                 <input
                   className="text-input"
-                  placeholder="https://vty.dev/repo or github.com/you/plugin"
+                  placeholder="github.com/you/plugin or https://example.com/repo.json"
                   value={pluginRepoUrl}
                   onChange={(e) => setPluginRepoUrl(e.target.value)}
                   disabled={!developerMode}
@@ -558,9 +555,9 @@ export function SettingsApp() {
               <button
                 className="linkish pad"
                 type="button"
-                onClick={() => void openUrl("https://vty.dev/repo")}
+                onClick={() => void openUrl(PLUGIN_FEED_PAGE_URL)}
               >
-                View feed (vty.dev/repo)
+                View plugin feed
               </button>
             </Section>
 
@@ -587,9 +584,9 @@ export function SettingsApp() {
                   <button
                     type="button"
                     className="linkish"
-                    onClick={() => void openUrl("https://vty.dev/developers.html")}
+                    onClick={() => void openUrl(DEVELOPERS_GUIDE_URL)}
                   >
-                    vty.dev/developers
+                    Developer guide
                   </button>
                 </p>
               </Section>
@@ -731,7 +728,7 @@ export function SettingsApp() {
               <Row label="Feed URL">
                 <input
                   className="text-input"
-                  placeholder="https://vty.dev/updates"
+                  placeholder="https://example.com/updates.json"
                   value={updateFeedUrl}
                   onChange={(e) => setUpdateFeedUrl(e.target.value)}
                 />
@@ -792,7 +789,7 @@ export function SettingsApp() {
                 <Row label="Plugin repo URL">
                   <input
                     className="text-input"
-                    placeholder="https://vty.dev/repo or github.com/you/plugin"
+                    placeholder="github.com/you/plugin or https://example.com/repo.json"
                     value={pluginRepoUrl}
                     onChange={(e) => setPluginRepoUrl(e.target.value)}
                   />
@@ -804,7 +801,7 @@ export function SettingsApp() {
                 <Row label="Update feed URL">
                   <input
                     className="text-input"
-                    placeholder="https://vty.dev/updates"
+                    placeholder="https://example.com/updates.json"
                     value={updateFeedUrl}
                     onChange={(e) => setUpdateFeedUrl(e.target.value)}
                   />

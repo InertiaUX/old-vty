@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>v0.1.3</strong><br>
-  <a href="https://vty.dev">vty.dev</a> · open source by <a href="https://github.com/InertiaUX">Inertia</a>
+  open source by <a href="https://github.com/InertiaUX">Inertia</a>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ It’s a natural fit for the FiveM community, and for livestreamers who want qui
 
 All assets: [GitHub Releases](https://github.com/InertiaUX/Velocity/releases). Install notes: [docs/install.md](docs/install.md).
 
-Site: [https://vty.dev](https://vty.dev) · Optional tip toward signing: [vty.dev/#support](https://vty.dev/#support)
+Optional tip toward signing: [GitHub Sponsors](https://github.com/sponsors/InertiaUX)
 
 ## Develop
 
@@ -68,11 +68,11 @@ npm run build:web
 Tag `v*` to run [.github/workflows/release.yml](.github/workflows/release.yml) and attach multi-platform artifacts.
 ## Plugins
 
-Velocity is a lightweight host for many tools: [DEVELOPERS.md](DEVELOPERS.md) · [vty.dev/developers](https://vty.dev/developers.html)
+Velocity is a lightweight host for many tools: [DEVELOPERS.md](DEVELOPERS.md)
 
 **Install:** Plugins → Browse library (official repo) or Install from disk → confirm permissions → Open / Add to Home.
 
-Catalog: [vty.dev/library](https://vty.dev/library) · Feed: [vty.dev/repo](https://vty.dev/repo) · Repo docs: [docs/plugin-repo.md](docs/plugin-repo.md)
+Feed: [apps/web/public/repo.json](apps/web/public/repo.json) · Repo docs: [docs/plugin-repo.md](docs/plugin-repo.md)
 
 Spotify example: create an app at the [Spotify Dashboard](https://developer.spotify.com/dashboard), redirect `http://127.0.0.1:18766/callback`, paste the **Client ID** in the tile (never commit a secret). Premium required for remote playback.
 
@@ -80,7 +80,7 @@ Spotify example: create an app at the [Spotify Dashboard](https://developer.spot
 
 ```
 apps/desktop/     Tauri 2 + React phone shell
-apps/web/         Site (vty.dev) + /library + /repo
+apps/web/         Static site, library, and plugin feed
 packages/sdk/     @velocity/sdk
 plugins/          Example plugins
 docs/             Install, architecture, plugin repo, screenshots
@@ -89,7 +89,7 @@ scripts/          Dev / build / repo packaging helpers
 
 ## Updates
 
-Settings → **Updates** checks [https://vty.dev/updates](https://vty.dev/updates) (with GitHub fallbacks). Example: [docs/update-feed.example.json](docs/update-feed.example.json).
+Settings → **Updates** checks [docs/update-feed.json](docs/update-feed.json) (with GitHub fallbacks). Example: [docs/update-feed.example.json](docs/update-feed.example.json).
 
 ## License
 

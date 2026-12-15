@@ -2,7 +2,7 @@
 
 Velocity is a **lightweight phone host**. Features ship as HTML plugins that depend on a thin host API (`window.VelocityPlugin` / `@velocity/sdk`), not on forking the shell.
 
-Site: [vty.dev/developers](https://vty.dev/developers.html). Types: [`packages/sdk`](packages/sdk).
+Types: [`packages/sdk`](packages/sdk).
 
 ## Host guarantees
 
@@ -284,7 +284,7 @@ import type { VelocityPluginManifest } from "@velocity/sdk";
 
 ## Plugin repositories
 
-Users can browse and install from a remote catalog (default [vty.dev/repo](https://vty.dev/repo), web UI [vty.dev/library](https://vty.dev/library)).
+Users can browse and install from a remote catalog (default feed: [apps/web/public/repo.json](apps/web/public/repo.json)).
 
 To host your own source:
 
